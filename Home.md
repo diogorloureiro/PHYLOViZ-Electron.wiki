@@ -1,0 +1,9 @@
+Welcome to the PHYLOViZ-Electron-Private wiki!
+
+Reunião 21/02
+- Algoritmo Radial de Visualização, adicionado ao repositório 
+  As páginas que interessam são: pg 642 e 643. Existem outras páginas que definem alguns termos, como por exemplo
+        1) LeafCount ( root ) nº de folhas da árvore com raíz root;
+        2) WedgeSize: para quem já não se recorda, o perímetro de uma circunferência é 2 raiodocirculo pi. Ora o WedgeSize de cada vértice é qual é o perímetro da fatia do círculo que lhe corresponde
+        3) RightBorder-> é o ângulo (da direita para a esquerda) do pedaço da fatia que se está a considerar.
+        4) As coordenadas de um vértice v são dadas por x(v) e y(v) e são dadas em coordenadas polares (https://en.wikipedia.org/wiki/Polar_coordinate_system --> ver a secção "Converting between polar and Cartesian coordinates"
