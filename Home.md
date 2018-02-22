@@ -14,3 +14,5 @@ Reunião 21/02
 - Outras bibliotecas de visualização: (D3.js) https://d3js.org/; Prefuse (http://prefuse.org/); PhyloCanvas (http://phylocanvas.org/), mas não escala muito;
 
 - Primeiros exemplos https://github.com/DrLDiogo/PHYLOViZ-Electron-Private/blob/master/test-files.zip sem isolate data
+
+Reunião 22/02
